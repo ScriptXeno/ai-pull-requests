@@ -1,0 +1,20 @@
+claude 2342 distinct repos 2093 authors 2052
+   0 stars n 1222 52.2% merged 94.7 (93-96) median min 11 <5m 34.6 (32-37)
+   1-9 n 639 27.3% merged 94.7 (93-96) median min 20 <5m 27.1 (24-31)
+   10-99 n 221 9.4% merged 91.0 (86-94) median min 43 <5m 18.9 (14-25)
+   100+ n 260 11.1% merged 71.9 (66-77) median min 144 <5m 5.3 (3-10)
+   1000+ n 68 2.9% merged 80.9 (70-88) median min 137 <5m 1.8 (0-10)
+   own repo n 1428 61.0% merged 95.2 (94-96) median min 13
+   someone else n 914 39.0% merged 86.5 (84-89) median min 36
+   outsider (CONTRIBUTOR/NONE) n 505 21.6% merged 81.6 (78-85) median min 36
+   still open 3.3 (3-4) closed unmerged 4.9 (4-6)
+people 1563 distinct repos 1473 authors 1472
+   0 stars n 867 55.5% merged 90.5 (88-92) median min 6 <5m 47.4 (44-51)
+   1-9 n 396 25.3% merged 93.2 (90-95) median min 21 <5m 27.4 (23-32)
+   10-99 n 119 7.6% merged 86.6 (79-92) median min 65 <5m 17.5 (11-26)
+   100+ n 181 11.6% merged 69.1 (62-75) median min 169 <5m 8.8 (5-15)
+   1000+ n 82 5.2% merged 72.0 (61-81) median min 176 <5m 6.8 (3-16)
+   own repo n 937 59.9% merged 91.5 (89-93) median min 8
+   someone else n 626 40.1% merged 83.9 (81-87) median min 38
+   outsider (CONTRIBUTOR/NONE) n 322 20.6% merged 76.7 (72-81) median min 84
+   still open 5.8 (5-7) closed unmerged 5.8 (5-7)
